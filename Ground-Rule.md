@@ -34,13 +34,13 @@
 ## 컨벤션
 - eslint, prettier, ts, husky(예정)
 - 함수형 프로그래밍 지향
-- 변수명 : 카멜
-- 클래스명 : 스네이크
+- 변수명 : camelCase
+- 클래스명 : snake_case
 - react 파일이름 :
-    * UI : 파스칼 + .tsx
-    * 로직 : 카멜 + .ts
-- backend 파일이름 : 카멜
-- db : 스네이크
+    * UI : PascalCase + .tsx
+    * 로직 : camelCase + .ts
+- backend 파일이름 : camelCase
+- db : snake_case
 
 ## 데모
 - 1주일마다 데모 시나리오 작성
