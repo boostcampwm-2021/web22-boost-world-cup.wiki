@@ -1,5 +1,3 @@
-# Git Convention
-
 ## branch전략
 - git-flow사용
 - branch합칠 때 rebase 이용
