@@ -6,10 +6,12 @@
  </ul>
 <h1>📚 Project Document</h1>
  <ul>
+  <li>기획서</li>
   <li>API 명세서</li>
   <li>DATABASE</li>
  </ul>
-<h1>Daily Scrum</h1>
+<hr>
+<h3>Daily Scrum</h3>
  <details>
  <summary>week1</summary>
   <ul>
@@ -41,21 +43,21 @@
   <ul>
   </ul>
  </details>
-<h1>Mentoring</h1>
+<h3>Mentoring</h3>
 <u1>
- <li>week1 멘토링</li>
- <li>week2 멘토링</li>
- <li>week3 멘토링</li>
- <li>week4 멘토링</li>
- <li>week5 멘토링</li>
- <li>week6 멘토링</li>
+ <li>week1</li>
+ <li>week2</li>
+ <li>week3</li>
+ <li>week4</li>
+ <li>week5</li>
+ <li>week6</li>
 </ul>
-<h1>그룹 회고</h1>
+<h3>그룹 회고</h3>
 <u1>
- <li>week1 그룹 회고</li>
- <li>week2 그룹 회고</li>
- <li>week3 그룹 회고</li>
- <li>week4 그룹 회고</li>
- <li>week5 그룹 회고</li>
- <li>week6 그룹 회고</li>
+ <li>week1</li>
+ <li>week2</li>
+ <li>week3</li>
+ <li>week4</li>
+ <li>week5</li>
+ <li>week6</li>
 </ul>
