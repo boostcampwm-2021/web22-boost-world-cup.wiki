@@ -14,7 +14,8 @@
  <details>
  <summary>week1</summary>
   <ul>
-   <li>10/26(월) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day01-0a587bee95e44e8b87599ae94609c1ba'>10/26(월) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day02-72c187921a3b482a9a2a8c5fc44b8ad6'>10/27(화) 스크럼</li>
   </ul>
  </details>
 <details>
