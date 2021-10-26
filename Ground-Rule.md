@@ -22,26 +22,6 @@
 - 프로젝트 배포 : ncloud 
 - 배포 자동화 : jenkins(예정)
 
-## branch전략
-- git-flow사용
-- branch합칠 때 rebase 이용
-- master, dev, 개인브랜치 형태로 구성
-- dev브랜치 : 개발시 사용하는 브랜치
-- master : release할 때 사용하는 브랜치
-- 하루 1PR 필수
-- commit할 때 로그 및 불필요한 주석 제거
-
-## 컨벤션
-- eslint, prettier, ts, husky(예정)
-- 함수형 프로그래밍 지향
-- 변수명 : camelCase
-- 클래스명 : snake_case
-- react 파일이름 :
-    * UI : PascalCase + .tsx
-    * 로직 : camelCase + .ts
-- backend 파일이름 : camelCase
-- db : snake_case
-
 ## 데모
 - 1주일마다 데모 시나리오 작성
 - 데모 시나리오대로 개발 진행 예정
