@@ -6,7 +6,7 @@
  </ul>
 <h1>📚 Project Document</h1>
  <ul>
-  <li>기획서</li>
+  <li><a href='https://www.notion.so/d3b96207c4b245ee9166bc9524580fd5'>기획서</li>
   <li>API 명세서</li>
   <li>DATABASE</li>
  </ul>
