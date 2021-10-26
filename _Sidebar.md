@@ -10,7 +10,7 @@
   <li>API 명세서</li>
   <li>DATABASE</li>
  </ul>
-<h1>Daily Scrum</h1>
+<h1>🐤 Daily Scrum</h1>
  <details>
  <summary>week1</summary>
   <ul>
@@ -42,7 +42,7 @@
   <ul>
   </ul>
  </details>
-<h1>Mentoring</h1>
+<h1>🐤 Mentoring</h1>
 <u1>
  <li>week1</li>
  <li>week2</li>
@@ -51,7 +51,7 @@
  <li>week5</li>
  <li>week6</li>
 </ul>
-<h1>그룹 회고</h1>
+<h1>🐤 그룹 회고</h1>
 <u1>
  <li>week1</li>
  <li>week2</li>
