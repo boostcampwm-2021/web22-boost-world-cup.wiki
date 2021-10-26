@@ -7,6 +7,6 @@
 * BE 파일이름 : camelCase
 * db : snake_case
 
-### code convention 
+## code convention 
   * eslint, prettier, ts, husky(예정)
   * 함수형 프로그래밍 지향
