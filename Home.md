@@ -6,7 +6,7 @@
 # 데일리 스크럼
 |Week|월|화|수|목|금|
 |---|---|---|---|---|---|
-|1|[10/25](https://saber-lentil-317.notion.site/Day01-0a587bee95e44e8b87599ae94609c1ba)|[10/26](https://saber-lentil-317.notion.site/Day02-72c187921a3b482a9a2a8c5fc44b8ad6)|10/27|10/28|10/29|
+|1|[10/25](https://saber-lentil-317.notion.site/Day01-0a587bee95e44e8b87599ae94609c1ba)|[10/26](https://saber-lentil-317.notion.site/Day02-72c187921a3b482a9a2a8c5fc44b8ad6)|[10/27](https://saber-lentil-317.notion.site/Day03-ba905827065444fea70007202b2748e4)|10/28|10/29|
 |2|11/01|11/02|11/03|11/04|11/05|
 |3|11/08|11/09|11/10|11/11|11/12|
 |4|11/15|11/16|11/17|11/18|11/19|
