@@ -17,6 +17,7 @@
    <li><a href='https://saber-lentil-317.notion.site/Day01-0a587bee95e44e8b87599ae94609c1ba'>10/25(월) 스크럼</li>
    <li><a href='https://saber-lentil-317.notion.site/Day02-72c187921a3b482a9a2a8c5fc44b8ad6'>10/26(화) 스크럼</li>
    <li><a href='https://saber-lentil-317.notion.site/Day03-ba905827065444fea70007202b2748e4'>10/27(수) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day04-6a9f5669616241919139a74fe94714ff'>10/28(목) 스크럼</li>
   </ul>
  </details>
 <details>
@@ -46,7 +47,7 @@
  </details>
 <h1>🐤 Mentoring</h1>
 <u1>
- <li>week1</li>
+ <li><a href='https://saber-lentil-317.notion.site/Week1-671ebfdda5f344d483654a99fb5c8f91'>week1</li>
  <li>week2</li>
  <li>week3</li>
  <li>week4</li>
