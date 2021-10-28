@@ -7,6 +7,7 @@
 <h1>📚 Project Document</h1>
  <ul>
   <li><a href='https://www.notion.so/d3b96207c4b245ee9166bc9524580fd5'>기획서</li>
+  <li><a href='www.google.com'>프로젝트 요구사항 명세서</li>
   <li>API 명세서</li>
   <li>DATABASE</li>
  </ul>
