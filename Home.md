@@ -14,4 +14,4 @@
 |6|11/29|11/30|12/01|12/02|12/03|
 
 # EER
-![스크린샷 2021-10-26 오후 5 55 43](https://user-images.githubusercontent.com/56618964/139225931-6c7a9d4d-8725-4dc2-b981-72bc7338260a.png)
+![스크린샷 2021-10-28 오후 6 11 34](https://user-images.githubusercontent.com/56618964/139225988-415c896a-9f64-48b5-84ea-0e3a8b8f1676.png)
