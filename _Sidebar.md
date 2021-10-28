@@ -8,7 +8,7 @@
  <ul>
   <li><a href='https://www.notion.so/d3b96207c4b245ee9166bc9524580fd5'>기획서</li>
   <li><a href='www.google.com'>프로젝트 요구사항 명세서</li>
-  <li>API 명세서</li>
+  <li><a href='https://saber-lentil-317.notion.site/API-4f7490d2fb0f440e878fee972446626a'>API 명세서</li>
   <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/EER'>DATABASE</li>
  </ul>
 <h1>🐤 Daily Scrum</h1>
