@@ -1,8 +1,8 @@
 <h1>🎲 Ground Rule</h1>
  <ul>
-  <li><a href='https://github.com/boostcampwm-2021/web22-/wiki/Ground-Rule'>Team Rule</li>
-  <li><a href='https://github.com/boostcampwm-2021/web22-/wiki/Naming-Convention'>Naming Convention</li>
-  <li><a href='https://github.com/boostcampwm-2021/web22-/wiki/Git-Convention'>Git Convention</li>
+  <li><a href='Ground Rule'>Team Rule</li>
+  <li><a href='Naming Convention'>Naming Convention</li>
+  <li><a href='Git Convention'>Git Convention</li>
  </ul>
 <h1>📚 Project Document</h1>
  <ul>
