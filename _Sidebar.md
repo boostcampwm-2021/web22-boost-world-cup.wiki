@@ -57,7 +57,7 @@
 </ul>
 <h1>🐤 그룹 회고</h1>
 <u1>
- <li>week1</li>
+ <li><a href='https://saber-lentil-317.notion.site/Week1-e15f334793a6424bae30cc58c4f71ab6'>week1</li>
  <li>week2</li>
  <li>week3</li>
  <li>week4</li>
