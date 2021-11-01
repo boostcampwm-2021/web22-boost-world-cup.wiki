@@ -10,3 +10,4 @@
 ## code convention 
   * eslint, prettier, ts, husky(예정)
   * 함수형 프로그래밍 지향
+  * 비동기 처리 : async, await
