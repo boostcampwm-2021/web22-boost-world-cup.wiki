@@ -26,6 +26,7 @@
  <summary>week2</summary>
   <ul>
    <li><a href='https://saber-lentil-317.notion.site/Day06-a563cb5f6a31422f84de88826fecfca8'>11/1(월) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day07-ba7cb856e495403fa6bab5e93ecd7153'>11/2(화) 스크럼</li>
   </ul>
  </details>
 <details>
