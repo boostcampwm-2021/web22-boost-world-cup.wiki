@@ -27,6 +27,7 @@
   <ul>
    <li><a href='https://saber-lentil-317.notion.site/Day06-a563cb5f6a31422f84de88826fecfca8'>11/1(월) 스크럼</li>
    <li><a href='https://saber-lentil-317.notion.site/Day07-ba7cb856e495403fa6bab5e93ecd7153'>11/2(화) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day08-27437958218745648f7eece672b92a6e'>11/3(수) 스크럼</li>
   </ul>
  </details>
 <details>
