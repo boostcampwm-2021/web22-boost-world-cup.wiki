@@ -28,7 +28,8 @@
    <li><a href='https://saber-lentil-317.notion.site/Day06-a563cb5f6a31422f84de88826fecfca8'>11/1(월) 스크럼</li>
    <li><a href='https://saber-lentil-317.notion.site/Day07-ba7cb856e495403fa6bab5e93ecd7153'>11/2(화) 스크럼</li>
    <li><a href='https://saber-lentil-317.notion.site/Day08-27437958218745648f7eece672b92a6e'>11/3(수) 스크럼</li>
-   <li><a href='https://saber-lentil-317.notion.site/Day09-a5ab9378302a4112b4f5a1710aab4bfa'>11/4(수) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day09-a5ab9378302a4112b4f5a1710aab4bfa'>11/4(목) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Week2-1e60fc3024cb425ca6569406daccbd28'>11/5(금) 피어세션</li>
   </ul>
  </details>
 <details>
