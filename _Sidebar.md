@@ -14,7 +14,7 @@
 <h1>🗣 기술 공유</h1>
  <ul>
   <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/typeorm'>TypeORM</li>
-  <li>웹에서 클라우드로 이미지 업로드하기</li>
+  <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EA%B8%B0%EB%8A%A5'>웹에서 클라우드로 이미지 업로드하기</li>
  </ul>
 <h1>🐤 Daily Scrum & Peer</h1>
  <details>
