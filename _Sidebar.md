@@ -36,6 +36,8 @@
  <summary>week3</summary>
   <ul>
    <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D'>11/8(월) 스프린트</li>
+   <li><a href='https://saber-lentil-317.notion.site/Day12-f60721629a72481295645c5f6a898579'>11/9(화) 스크럼</li>
+   <li><a href='https://saber-lentil-317.notion.site/Week3-ac82329f4eca4270986cfa853a5cc50e'>11/10(수) 스크럼</li>
   </ul>
  </details>
 <details>
