@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|
 |1|[10/25](https://saber-lentil-317.notion.site/Day01-0a587bee95e44e8b87599ae94609c1ba)|[10/26](https://saber-lentil-317.notion.site/Day02-72c187921a3b482a9a2a8c5fc44b8ad6)|[10/27](https://saber-lentil-317.notion.site/Day03-ba905827065444fea70007202b2748e4)|[10/28](https://saber-lentil-317.notion.site/Day04-6a9f5669616241919139a74fe94714ff)|[10/29](https://saber-lentil-317.notion.site/Day05-f504365aec754888934db6ff79dc5edf)|
 |2|[11/01](https://saber-lentil-317.notion.site/Day06-a563cb5f6a31422f84de88826fecfca8)|[11/02](https://saber-lentil-317.notion.site/Day07-ba7cb856e495403fa6bab5e93ecd7153)|[11/03](https://saber-lentil-317.notion.site/Day08-27437958218745648f7eece672b92a6e)|[11/04](https://saber-lentil-317.notion.site/Day09-a5ab9378302a4112b4f5a1710aab4bfa)|[11/05](https://saber-lentil-317.notion.site/Week2-1e60fc3024cb425ca6569406daccbd28)|
-|3|[11/08](https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|11/09|11/10|11/11|11/12|
+|3|[11/08](https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week3-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|[11/09](https://saber-lentil-317.notion.site/Day12-f60721629a72481295645c5f6a898579)|[11/10](https://saber-lentil-317.notion.site/Day13-bb67a6b3fc2240849a8c430f19368255)|11/11|11/12|
 |4|11/15|11/16|11/17|11/18|11/19|
 |5|11/22|11/23|11/24|11/25|11/26|
 |6|11/29|11/30|12/01|12/02|12/03|
