@@ -73,3 +73,8 @@
  <li>week5</li>
  <li>week6</li>
 </ul>
+<h1>🗣 기술 공유</h1>
+<ul>
+ <li>typeorm</li>
+ <li>웹에서 클라우드로 이미지 업로드하기</li>
+</ul>
