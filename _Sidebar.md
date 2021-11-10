@@ -11,6 +11,11 @@
   <li><a href='https://saber-lentil-317.notion.site/API-4f7490d2fb0f440e878fee972446626a'>API 명세서</li>
   <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/EER'>DATABASE</li>
  </ul>
+<h1>🗣 기술 공유</h1>
+ <ul>
+  <li>typeorm</li>
+  <li>웹에서 클라우드로 이미지 업로드하기</li>
+ </ul>
 <h1>🐤 Daily Scrum & Peer</h1>
  <details>
  <summary>week1</summary>
@@ -72,9 +77,4 @@
  <li>week4</li>
  <li>week5</li>
  <li>week6</li>
-</ul>
-<h1>🗣 기술 공유</h1>
-<ul>
- <li>typeorm</li>
- <li>웹에서 클라우드로 이미지 업로드하기</li>
 </ul>
