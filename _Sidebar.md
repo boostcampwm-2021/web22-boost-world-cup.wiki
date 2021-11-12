@@ -74,7 +74,7 @@
 <u1>
  <li><a href='https://saber-lentil-317.notion.site/Week1-e15f334793a6424bae30cc58c4f71ab6'>week1</li>
  <li><a href='https://saber-lentil-317.notion.site/Week2-849caa7bfb9643aaa853056569e17093'>week2</li>
- <li>week3</li>
+ <li><a href='https://cute-brain-fbe.notion.site/Week3-39733288dc1f49e1ab4f380abc1d3a15'>week3</li>
  <li>week4</li>
  <li>week5</li>
  <li>week6</li>
