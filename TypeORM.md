@@ -119,4 +119,3 @@ Data Mapper : 대규모 앱에서 보다 효과적이다.
 
 참고 : [https://yceffort.kr/2021/07/dont-use-nodjs-orm](https://yceffort.kr/2021/07/dont-use-nodjs-orm)
 
-## 데코레이터
