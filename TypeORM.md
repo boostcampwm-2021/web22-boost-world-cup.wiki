@@ -4,8 +4,6 @@ Object Relational Mapping 한국어로 객체-관계 맵핑이다.
 
 객체와 데이터베이스 시스템을 맵핑해주는 라이브러리이다.
 
-## 참고
-
 orm의 종류가 너무 다양해서 그 중 하나인 typeORM만 설명하기로 한다.
 
 ## 왜 필요할까?
@@ -27,10 +25,6 @@ ORM은 사용자가 코드로 작성한 문법을 sql 쿼리로 바꿔서 데이
 ![Untitled (1)](https://user-images.githubusercontent.com/87360898/141167692-3613a514-65cd-4aca-97aa-8f5ee0748e09.png)
 
 [https://github.com/typeorm/typeorm/tree/master/src/driver](https://github.com/typeorm/typeorm/tree/master/src/driver)
-
-## Entity란?
-
-## 데코레이터
 
 ## Active Record VS Data Mapper
 
@@ -124,3 +118,5 @@ Data Mapper : 대규모 앱에서 보다 효과적이다.
 어느것을 선택하던 자유....
 
 참고 : [https://yceffort.kr/2021/07/dont-use-nodjs-orm](https://yceffort.kr/2021/07/dont-use-nodjs-orm)
+
+## 데코레이터
