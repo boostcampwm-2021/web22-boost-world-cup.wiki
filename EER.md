@@ -1,1 +1,1 @@
-<img width="762" alt="스크린샷 2021-11-03 오후 4 02 59" src="https://user-images.githubusercontent.com/56618964/140020526-5f8c1c9f-d20d-4ed2-b099-feee97d6d1b0.png">
+<img width="740" alt="스크린샷 2021-11-15 오전 10 07 24" src="https://user-images.githubusercontent.com/56618964/141707185-bdf7a97b-5efd-4b8b-8848-f76d5032c653.png">
