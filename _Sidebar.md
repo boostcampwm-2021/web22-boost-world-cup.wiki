@@ -50,6 +50,7 @@
  <summary>week4</summary>
   <ul>
    <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week4-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D'>11/15(월) 스프린트</li>
+   <li><a href='https://cute-brain-fbe.notion.site/Day-17-f43f9a305303453495483a9e30a4b071'>11/16(화) 스크럼</li>
   </ul>
  </details>
 <details>
