@@ -22,7 +22,7 @@
 - [ ] 메인 페이지 inputWord searchWord - 하나만 쓰면서 검색결과를 보여주고 나서 searchword를 초기화 (main)
 - [ ] ranking 리스트 pagination 기능 추가 (ranking)
 
-## css수정사항
+## css 수정사항
 - [ ] 1440px 단위로 맞춰서 수정
 - [X] 게임 이미지 비율맞춰서 수정 (game)
 - [ ] 공유하기 호버로 변경 or 속도 최적화 (main)
