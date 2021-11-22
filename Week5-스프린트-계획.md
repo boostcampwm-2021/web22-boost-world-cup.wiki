@@ -8,7 +8,7 @@
 - [ ] 드롭박스 요소 글자를 클릭해야 버튼이 클릭됨 (common header)
 - [X] 통계 svg 잘리는 문제(통계방법 수정) (ranking)
 - [X] 통계에서 한글자씩 검색할때마다 페이지 새로 보여줌 (ranking)
-- [ ] 통계에서 검색하면 모달이 그대로 보여짐 (ranking)
+- [X] 통계에서 검색하면 모달이 그대로 보여짐 (ranking)
 - [ ] 404에서 새로고침됨 (not found)
 - [ ] 통계페이지에서 내설정창 안가짐 (ranking + common header)
 - [ ] 홈화면에서 검색이나 태그 누르고 로고 클릭했을 때 기본 화면으로 돌아가지지 않음 (main)
@@ -20,7 +20,7 @@
 - [ ] 로그인할때 페이지 유지 
 - [ ] 데이터베이스 url저장관련 변경
 - [ ] 메인 페이지 inputWord searchWord - 하나만 쓰면서 검색결과를 보여주고 나서 searchword를 초기화 (main)
-- [ ] ranking 리스트 페이지 네이션 기능 추가 (ranking)
+- [ ] ranking 리스트 pagination 기능 추가 (ranking)
 
 ## css수정사항
 - [ ] 1440px 단위로 맞춰서 수정
