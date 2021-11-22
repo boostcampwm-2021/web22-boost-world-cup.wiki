@@ -20,6 +20,7 @@
 - [ ] 로그인할때 페이지 유지 
 - [ ] 데이터베이스 url저장관련 변경
 - [ ] 메인 페이지 inputWord searchWord - 하나만 쓰면서 검색결과를 보여주고 나서 searchword를 초기화 (main)
+- [ ] ranking 리스트 페이지 네이션 기능 추가 (ranking)
 
 ## css수정사항
 - [ ] 1440px 단위로 맞춰서 수정
