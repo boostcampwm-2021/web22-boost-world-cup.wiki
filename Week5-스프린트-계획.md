@@ -5,7 +5,7 @@
 - ~~게임에서 하나의 사진을 계속 클릭하면 넘어가 지지 않는 문제 (이벤트핸들러 중복 문제) (game)~~
 
 ## minor Bug
-- 드롭박스 요소 글자를 클릭해야 버튼이 클릭됨 (common header)
+- ~~드롭박스 요소 글자를 클릭해야 버튼이 클릭됨 (common header)~~
 - ~~통계 svg 잘리는 문제(통계방법 수정) (ranking)~~
 - ~~통계에서 한글자씩 검색할때마다 페이지 새로 보여줌 (ranking)~~
 - ~~통계에서 검색하면 모달이 그대로 보여짐 (ranking)~~
@@ -18,7 +18,7 @@
 - 데이터베이스 url저장관련 변경
 - **ranking 리스트 pagination 기능 추가 (ranking)**
 - 게임 추가에서 태그 여러개 넣을 수 있도록 수정(making)
-- 메인 페이지 inputWord searchWord - 하나만 쓰면서 검색결과를 보여주고 나서 searchword를 초기화 (main)
+- ~~메인 페이지 inputWord searchWord - 하나만 쓰면서 검색결과를 보여주고 나서 searchword를 초기화 (main)~~
 - ~~로그인 할 때 페이지 유지~~
 - ~~통계에 50대 추가 (ranking)~~
 - ~~태그 상위 10개만 보여지도록 수정 (main)~~
