@@ -17,7 +17,7 @@
 ## 수정사항
 - 데이터베이스 url저장관련 변경
 - **ranking 리스트 pagination 기능 추가 (ranking)**
-- 게임 추가에서 태그 여러개 넣을 수 있도록 수정(making)
+- ~~게임 추가에서 태그 여러개 넣을 수 있도록 수정(making)~~
 - ~~메인 페이지 inputWord searchWord - 하나만 쓰면서 검색결과를 보여주고 나서 searchword를 초기화 (main)~~
 - ~~로그인 할 때 페이지 유지~~
 - ~~통계에 50대 추가 (ranking)~~
