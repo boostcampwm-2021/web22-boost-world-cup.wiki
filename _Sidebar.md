@@ -59,6 +59,7 @@
  <summary>week5</summary>
   <ul>
    <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week5-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D'>11/22(월) 스프린트</li>
+   <li><a href='https://cute-brain-fbe.notion.site/Day21-67043ca95bb5442d95f2e6f6023c5eb8'>11/23(화) 스크럼</li>
   </ul>
  </details>
 <details>
