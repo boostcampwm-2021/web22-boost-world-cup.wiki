@@ -75,7 +75,7 @@
  <li><a href='https://saber-lentil-317.notion.site/Week2-ca81ec4664e04000a6ba2210566f7fe1'>week2</li>
  <li><a href='https://saber-lentil-317.notion.site/Week3-ac82329f4eca4270986cfa853a5cc50e'>week3</li>
  <li><a href='https://cute-brain-fbe.notion.site/Week4-c348df6472504f2f9a6bf5690a14ca33'>week4</li>
- <li>week5</li>
+ <li><a href='https://cute-brain-fbe.notion.site/Week5-b27197f0e1504129899dc7fba92f9a66'>week5</li>
  <li>week6</li>
 </ul>
 <h1>🐤 그룹 회고</h1>
