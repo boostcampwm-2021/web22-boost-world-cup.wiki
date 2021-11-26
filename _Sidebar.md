@@ -84,6 +84,6 @@
  <li><a href='https://saber-lentil-317.notion.site/Week2-849caa7bfb9643aaa853056569e17093'>week2</li>
  <li><a href='https://cute-brain-fbe.notion.site/Week3-39733288dc1f49e1ab4f380abc1d3a15'>week3</li>
  <li><a href='https://cute-brain-fbe.notion.site/Week4-327a55fc4e5844d58698f9ec694c6e5d'>week4</li>
- <li>week5</li>
+ <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week5-%ED%9A%8C%EA%B3%A0'>week5</li>
  <li>week6</li>
 </ul>
