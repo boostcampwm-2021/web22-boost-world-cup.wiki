@@ -5,7 +5,7 @@
 4. 페이지 컴포넌트 lazy import
 5. Header, ImgInput, WorldcupList(MyWorldcupList), UserInfoForm 컴포넌트 리팩토링 (슬롯패턴)
 6. 수정 페이지 완료버튼 추가
-7. useModal 추가
+7. ~~useModal 추가~~
 8. ~~타입 컨벤션 통일 (대소문자)~~
 9. keyword - tag 통일
 10. ~~무의미한 else제거~~
@@ -23,5 +23,5 @@
 
 
 ## 중요
-1. 마지막 남은 주차 재미있는 팀활동하기
+1. ### 마지막 남은 주차 재미있는 팀활동하기
 
