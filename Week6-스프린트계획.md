@@ -2,8 +2,8 @@
 1. 게임 화면 이미지 placeholder
 2. 월드컵 생성&수정 폼검증
 3. 이미지 업로드 검증(용량,타입)
-4. ~~페이지 컴포넌트 lazy import~~
-5. Header, ImgInput, WorldcupList(MyWorldcupList), UserInfoForm 컴포넌트 리팩토링 (슬롯패턴)
+4. Header, ImgInput, WorldcupList(MyWorldcupList), UserInfoForm 컴포넌트 리팩토링 (슬롯패턴)
+5. ~~페이지 컴포넌트 lazy import~~
 6. ~~수정 페이지 완료버튼 추가~~
 7. ~~useModal 추가~~
 8. ~~타입 컨벤션 통일 (대소문자)~~
