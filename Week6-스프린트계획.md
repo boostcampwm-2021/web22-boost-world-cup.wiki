@@ -1,17 +1,18 @@
 ## 주간 스프린트 계획
-1. 게임 화면 이미지 placeholder
-2. 월드컵 생성&수정 폼검증
-3. 이미지 업로드 검증(용량,타입)
-4. Header, ImgInput, WorldcupList(MyWorldcupList), UserInfoForm 컴포넌트 리팩토링 (슬롯패턴)
-5. ~~페이지 컴포넌트 lazy import~~
-6. ~~수정 페이지 완료버튼 추가~~
-7. ~~useModal 추가~~
-8. ~~타입 컨벤션 통일 (대소문자)~~
-9. ~~keyword - tag 통일~~
-10. ~~무의미한 else제거~~
-11. ~~useTrottle & 랭킹페이지 검색 쓰로틀링~~
-12. ~~내가만든월드컵 css수정~~
-13. ~~월드컵게임에서 이미지 뒤에 (.png)같은 확장자 지우기~~
+
+1. 이미지 업로드 검증(용량,타입)
+2. Header, ImgInput, WorldcupList(MyWorldcupList), UserInfoForm 컴포넌트 리팩토링 (슬롯패턴)
+3. ~~페이지 컴포넌트 lazy import~~
+4. ~~수정 페이지 완료버튼 추가~~
+5. ~~useModal 추가~~
+6. ~~타입 컨벤션 통일 (대소문자)~~
+7. ~~keyword - tag 통일~~
+8. ~~무의미한 else제거~~
+9. ~~useTrottle & 랭킹페이지 검색 쓰로틀링~~
+10. ~~내가만든월드컵 css수정~~
+11. ~~월드컵게임에서 이미지 뒤에 (.png)같은 확장자 지우기~~
+12. ~~게임 화면 이미지 placeholder~~
+13. ~~월드컵 생성&수정 폼검증~~
 
 
 ## 기타 오류 수정
