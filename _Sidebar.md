@@ -70,6 +70,7 @@
    <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/Week6-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%EA%B3%84%ED%9A%8D'>11/29(월) 스프린트</li>
    <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/11-30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC'>11/30(화) 스크럼</li>
    <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/12-1-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BD'>12/1(수) 스크럼</li>
+   <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/12-2-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC'>12/2(목) 스크럼</li>
   </ul>
  </details>
 <h1>🐤 Mentoring</h1>
