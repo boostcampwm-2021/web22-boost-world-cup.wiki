@@ -80,7 +80,7 @@
  <li><a href='https://saber-lentil-317.notion.site/Week3-ac82329f4eca4270986cfa853a5cc50e'>week3</li>
  <li><a href='https://cute-brain-fbe.notion.site/Week4-c348df6472504f2f9a6bf5690a14ca33'>week4</li>
  <li><a href='https://cute-brain-fbe.notion.site/Week5-b27197f0e1504129899dc7fba92f9a66'>week5</li>
- <li>week6</li>
+ <li><a href='https://github.com/boostcampwm-2021/web22-boost-world-cup/wiki/week6-%EB%A9%98%ED%86%A0%EB%A7%81'>week6</li>
 </ul>
 <h1>🐤 그룹 회고</h1>
 <u1>
